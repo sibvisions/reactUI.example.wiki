@@ -54,8 +54,8 @@ icon | string, undefined | An icon which will be displayed in the menu. FontAwes
 # Example
 The custom-screen will be added to the menu-group specified.
 
-![menu-entry](../readme-images/cs-menuentry.PNG)
+![menu-entry](https://github.com/sibvisions/reactUI.example/blob/main/src/readme-files/readme-images/cs-menuentry.PNG)
 
 Here is an example custom screen I added with components which are not available in VisionX! [Sources can be found here](../../features/CustomProjectScreen.tsx)
 
-![example-custom-screen](../readme-images/cs-example.PNG)
+![example-custom-screen](https://github.com/sibvisions/reactUI.example/blob/main/src/readme-files/readme-images/cs-example.PNG)
