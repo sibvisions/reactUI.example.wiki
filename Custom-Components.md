@@ -9,7 +9,7 @@ Use custom-components if you want to add your react components, which aren't sup
 
 # Implementation
 
-1. First you need to register a [screen-wrapper](src/readme-files/screen-wrapper) for the screen where the custom-component is placed. In the screen-wrapper create a variable which uses the ```useAPI``` hook to gain access to api-functions.
+1. First you need to register a [screen-wrapper](https://github.com/sibvisions/reactUI.example/wiki/Screen-Wrappers) for the screen where the custom-component is placed. In the screen-wrapper create a variable which uses the ```useAPI``` hook to gain access to api-functions.
 
 ```typescript
 const api = useAPI();
