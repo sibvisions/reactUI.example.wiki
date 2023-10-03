@@ -2,7 +2,7 @@
 By extending existing components of a VisionX workscreen, you are able to execute your own code additionally, when the extendable events are called.
 
 ## Implementation
-1. Add a [screen-wrapper](../screen-wrapper/) for the screen, which contains, the component you want to extend.
+1. Add a [screen-wrapper](https://github.com/sibvisions/reactUI.example/wiki/Screen-Wrappers) for the screen, which contains, the component you want to extend.
 
 ``` typescript
 api.addScreenWrapper("Com-K3", <ScreenWrapperButton />)
